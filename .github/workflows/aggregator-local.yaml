@@ -55,6 +55,8 @@ jobs:
         env:
           SKIP_ALIVE_CHECK: ${{ inputs.skip_alive_check || vars.SKIP_ALIVE_CHECK || 'false' }}
           ENABLE_SPECIAL_PROTOCOLS: ${{ inputs.enable_special_protocols || vars.ENABLE_SPECIAL_PROTOCOLS || 'true' }}
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          GH_COOKIE: ${{ secrets.GH_COOKIE }}
         run: |
           mkdir -p "$LOCAL_BASEDIR"
           python -u subscribe/process.py \
