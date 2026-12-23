@@ -1,0 +1,100 @@
+{
+  "sites": [],
+  "crawl": {
+    "enable": true,
+    "exclude": "",
+    "max_fails": 5,
+    "include_nodes": true,
+    "persist": {
+      "subscribe": "crawledsubs",
+      "nodes": "crawledproxies"
+    },
+    "task": {
+      "rename": "",
+      "include": "",
+      "exclude": ""
+    },
+    "telegram": {
+      "enable": false,
+      "pages": 3,
+      "exclude": "",
+      "channels": {}
+    },
+    "google": {
+      "enable": false,
+      "exclude": "",
+      "limit": 100,
+      "days": 7,
+      "exclude_sites": [],
+      "push_to": []
+    },
+    "yandex": {
+      "enable": false,
+      "exclude": "",
+      "days": 3,
+      "pages": 5,
+      "exclude_sites": [],
+      "push_to": []
+    },
+    "github": {
+      "enable": true,
+      "pages": 2,
+      "push_to": [
+        "default"
+      ],
+      "exclude": "",
+      "exclude_repos": []
+    },
+    "twitter": {
+      "enable": false,
+      "users": {}
+    },
+    "repositories": [],
+    "pages": [],
+    "scripts": []
+  },
+  "groups": {
+    "default": {
+      "emoji": true,
+      "list_only": false,
+      "targets": {
+        "clash": "clash-out",
+        "singbox": "singbox-out",
+        "v2ray": "v2ray-out"
+      },
+      "regularize": {
+        "enable": false,
+        "locate": true,
+        "residential": true,
+        "digits": 2
+      }
+    }
+  },
+  "storage": {
+    "engine": "local",
+    "base": "",
+    "domain": "",
+    "items": {
+      "clash-out": {
+        "folder_id": "subs",
+        "file_id": "clash.yaml"
+      },
+      "singbox-out": {
+        "folder_id": "subs",
+        "file_id": "singbox.json"
+      },
+      "v2ray-out": {
+        "folder_id": "subs",
+        "file_id": "v2ray.txt"
+      },
+      "crawledsubs": {
+        "folder_id": "cache",
+        "file_id": "crawledsubs.txt"
+      },
+      "crawledproxies": {
+        "folder_id": "cache",
+        "file_id": "crawledproxies.txt"
+      }
+    }
+  }
+}
