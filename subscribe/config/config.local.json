@@ -38,7 +38,7 @@
     },
     "github": {
       "enable": true,
-      "pages": 2,
+      "pages": 5,
       "push_to": [
         "default"
       ],
@@ -49,7 +49,28 @@
       "enable": false,
       "users": {}
     },
-    "repositories": [],
+    "repositories": [
+      {
+        "enable": true,
+        "username": "Au1rxx",
+        "repo": "free-vpn-subscriptions",
+        "commits": 3,
+        "exclude": "",
+        "push_to": [
+          "default"
+        ]
+      },
+      {
+        "enable": true,
+        "username": "SnapdragonLee",
+        "repo": "SystemProxy",
+        "commits": 3,
+        "exclude": "",
+        "push_to": [
+          "default"
+        ]
+      }
+    ],
     "pages": [],
     "scripts": []
   },
@@ -59,7 +80,6 @@
       "list_only": false,
       "targets": {
         "clash": "clash-out",
-        "singbox": "singbox-out",
         "v2ray": "v2ray-out"
       },
       "regularize": {
@@ -71,29 +91,29 @@
     }
   },
   "storage": {
-    "engine": "local",
+    "engine": "gist",
     "base": "",
     "domain": "",
     "items": {
       "clash-out": {
-        "folder_id": "subs",
-        "file_id": "clash.yaml"
-      },
-      "singbox-out": {
-        "folder_id": "subs",
-        "file_id": "singbox.json"
+        "username": "Pengyou0926",
+        "gist_id": "2ca40586e17ce3d1984c5f96bf81c0d7",
+        "filename": "clash.yaml"
       },
       "v2ray-out": {
-        "folder_id": "subs",
-        "file_id": "v2ray.txt"
+        "username": "Pengyou0926",
+        "gist_id": "2ca40586e17ce3d1984c5f96bf81c0d7",
+        "filename": "v2ray.txt"
       },
       "crawledsubs": {
-        "folder_id": "cache",
-        "file_id": "crawledsubs.txt"
+        "username": "Pengyou0926",
+        "gist_id": "2ca40586e17ce3d1984c5f96bf81c0d7",
+        "filename": "crawledsubs.txt"
       },
       "crawledproxies": {
-        "folder_id": "cache",
-        "file_id": "crawledproxies.txt"
+        "username": "Pengyou0926",
+        "gist_id": "2ca40586e17ce3d1984c5f96bf81c0d7",
+        "filename": "crawledproxies.txt"
       }
     }
   }
