@@ -57,6 +57,7 @@ jobs:
           ENABLE_SPECIAL_PROTOCOLS: ${{ inputs.enable_special_protocols || vars.ENABLE_SPECIAL_PROTOCOLS || 'true' }}
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           GH_COOKIE: ${{ secrets.GH_COOKIE }}
+          PUSH_TOKEN: ${{ secrets.PUSH_TOKEN }}
         run: |
           mkdir -p "$LOCAL_BASEDIR"
           python -u subscribe/process.py \
